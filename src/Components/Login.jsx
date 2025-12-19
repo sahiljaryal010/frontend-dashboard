@@ -16,7 +16,7 @@ function Login() {
 
      async  function handlelogin(){
         console.warn("done");
-        let result =await fetch('https://backend-dashboard-k1o0.onrender.com/Login',{
+        let result =await fetch('https://backend-dashboard-khcz.onrender.com/Login',{
             method :'post',
             body:JSON.stringify({email,password}),
             headers:{

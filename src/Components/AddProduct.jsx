@@ -16,7 +16,7 @@ function AddProduct() {
         }
 
         const userid=JSON.parse(localStorage.getItem('user'))._id;
-        let result= await fetch("https://backend-dashboard-k1o0.onrender.com/add-Product",{
+        let result= await fetch("https://backend-dashboard-khcz.onrender.com",{
             method:'post',
             body:JSON.stringify({name,category,price,company,userid}),
             headers:{

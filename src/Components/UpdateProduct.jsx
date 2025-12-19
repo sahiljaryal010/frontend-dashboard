@@ -18,7 +18,7 @@ function UpdateProduct() {
     // Prefill Update Form
     const getProductDetail=async ()=>{
         console.warn(params)
-        let result=await fetch(`https://backend-dashboard-k1o0.onrender.com/product/${params.id}`)
+        let result=await fetch(`https://backend-dashboard-khcz.onrender.com/product/${params.id}`)
         result=await result.json();
         setname(result.name)
         setprice(result.price)
@@ -30,7 +30,7 @@ function UpdateProduct() {
     // Update Product Api
     async function handleUpdate(){
         console.warn(name,price,category,company)
-let result =await fetch(`https://backend-dashboard-k1o0.onrender.com/${params.id}`,{
+let result =await fetch(`https://backend-dashboard-khcz.onrender.com/${params.id}`,{
     method:'put',
     body:JSON.stringify({name,price,category,company}),
     headers:{

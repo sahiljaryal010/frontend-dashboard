@@ -30,7 +30,7 @@ function AddProductList() {
 
     const Handlesearchp=async(event)=>{
               let key=event.target.value;
-              let result=await fetch(`https://backend-dashboard-k1o0.onrender.com/search/${key}`);
+              let result=await fetch(`https://backend-dashboard-khcz.onrender.com/search/${key}`);
               result= await result.json();
               if(result){
                 setproduct(result)

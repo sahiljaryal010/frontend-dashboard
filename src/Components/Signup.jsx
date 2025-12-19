@@ -17,7 +17,7 @@ const Signup = () => {
 
   async function controldata() {
     console.warn(name, email, password)
-    let result = await fetch('https://backend-dashboard-k1o0.onrender.com/register', {
+    let result = await fetch('https://backend-dashboard-khcz.onrender.com/register', {
       method: 'post',
       body: JSON.stringify({ name, email, password }),
       headers: {
